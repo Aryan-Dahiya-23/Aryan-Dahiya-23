@@ -27,5 +27,3 @@ I’m exploring how to keep speech and captions in sync when AI agents take turn
 **Frontend** · React, Next.js, TanStack Query, Tailwind CSS, Tiptap<br>
 **Backend & data** · Node.js, Express, PostgreSQL, Prisma, Redis, S3<br>
 **AI & real-time** · LLM APIs, Inngest, Socket.IO, WebRTC
-
-I’m open to **full-stack and product engineering roles**. [Get in touch ↗](mailto:aryan23dahiya@gmail.com)
