@@ -1,9 +1,6 @@
-<a href="https://aryandahiya.com"><img align="right" src="./assets/ad.svg" width="64" height="64" alt="Aryan Dahiya’s portfolio"></a>
+[![Aryan Dahiya — Product Engineer · Full-Stack & AI](./assets/banner.png)](https://aryandahiya.com)
 
-# Aryan Dahiya
-
-**Product Engineer · Full-Stack & AI**<br>
-I build what I can’t stop thinking about.
+**I build what I can’t stop thinking about.**
 
 [Portfolio](https://aryandahiya.com) · [Résumé](https://aryandahiya.com/Aryan_Dahiya_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aryandahiya23) · [X](https://x.com/aryandahiya23) · [Email](mailto:aryan23dahiya@gmail.com)
 
@@ -23,6 +20,8 @@ I built a case management platform for ResolveX and adapted it for Synergy Arbit
 I’m exploring how to keep speech and captions in sync when AI agents take turns in a live debate.
 
 ### Tools I use
+
+<img src="./assets/languages-and-ui.png" width="300" alt="TypeScript, JavaScript, Go, Python, React and Next.js"> <img src="./assets/web-and-data.png" width="300" alt="Tailwind CSS, Node.js, PostgreSQL, Prisma, Redis and Socket.IO">
 
 **Languages** · TypeScript, JavaScript, Go, Python<br>
 **Frontend** · React, Next.js, TanStack Query, Tailwind CSS, Tiptap<br>
