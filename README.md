@@ -4,13 +4,18 @@
 
 [Portfolio](https://aryandahiya.com) · [Résumé](https://aryandahiya.com/Aryan_Dahiya_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aryandahiya23) · [X](https://x.com/aryandahiya23) · [Email](mailto:aryan23dahiya@gmail.com)
 
+<p align="center">
+  <a href="https://aryandahiya.com/case-study/sendit"><img src="./assets/sendit-impact.png" width="400" alt="SENDIT Markets: 2,000+ marketplace sellers and $50K+ in transaction volume"></a>
+  <a href="https://aryandahiya.com/case-study/resolvex-synergy"><img src="./assets/legal-impact.png" width="400" alt="ResolveX and Synergy Arbitration: 100K+ files managed for 15+ enterprise clients"></a>
+</p>
+
 ### What I’ve shipped
 
 **SENDIT Markets · Founding Engineer**<br>
-I built the dashboard that sellers used to set up shop, list products, manage orders and track sales. I also integrated on-chain payments for a marketplace that served **2,000+ sellers** and processed **$50K+ in transactions**. [Marketplace case study ↗](https://aryandahiya.com/case-study/sendit)
+I built the seller dashboard and integrated on-chain payments at SENDIT, a marketplace startup that raised **$300K+** in pre-seed funding. [Marketplace case study ↗](https://aryandahiya.com/case-study/sendit)
 
 **ResolveX & Synergy Arbitration · Freelance Software Engineer**<br>
-I built a case management platform for ResolveX and adapted it for Synergy Arbitration. Across both firms, the system handled **100,000+ files** for **15+ enterprise clients**. At ResolveX, I cut load times by **30%** through pagination and more efficient database queries. [Document systems case study ↗](https://aryandahiya.com/case-study/resolvex-synergy)
+I built ResolveX’s case management platform and cut load times by **30%** with pagination and faster database queries. I then adapted it for Synergy’s arbitration workflows. [Document systems case study ↗](https://aryandahiya.com/case-study/resolvex-synergy)
 
 ### Applied AI
 
