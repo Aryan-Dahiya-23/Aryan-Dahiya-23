@@ -2,7 +2,7 @@
 
 **I build what I can’t stop thinking about.**
 
-[Portfolio](https://aryandahiya.com) · [Résumé](https://aryandahiya.com/Aryan_Dahiya_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aryandahiya23) · [X](https://x.com/aryandahiya23) · [Email](mailto:aryan23dahiya@gmail.com)
+[Portfolio](https://aryandahiya.com) · [LinkedIn](https://www.linkedin.com/in/aryandahiya23) · [X](https://x.com/aryandahiya23) · [Email](mailto:aryan23dahiya@gmail.com)
 
 <p align="center">
   <a href="https://aryandahiya.com/case-study/sendit"><img src="./assets/sendit-impact.png" width="400" alt="SENDIT Markets: 2,000+ marketplace sellers and $50K+ in transaction volume"></a>
